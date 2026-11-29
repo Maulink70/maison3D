@@ -1,6 +1,7 @@
 {
   "git": {
     "deploymentEnabled": {
+      "ccr-*": false,
       "claude/*": false
     }
   },
